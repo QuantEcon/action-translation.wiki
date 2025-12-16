@@ -48,22 +48,22 @@ This matters for educational content where code comments explain what's happenin
 
 Beyond translation quality, there are strategic reasons for separate translated repositories:
 
-### 1. Discoverability & SEO
-A Chinese student searching "Python 经济学 教程" finds `lecture-python.zh-cn`. They won't find "English site + Google Translate."
-
-### 2. International Collaboration
+### 1. International Collaboration
 Native speakers can submit PRs to improve translations. Google Translate is read-only.
 
-### 3. Citability
-Permanent URLs that can be cited in academic work. Google Translate URLs depend on their service and model changes.
-
-### 4. Quality Control
+### 2. Quality Control
 - **Custom glossaries**: 357 terms ensure "marginal utility" → "边际效用" consistently
 - **Human review**: All translations go through PR review before publication
 - **Code-aware**: Translates comments while preserving variable names
 
-### 5. Alternative Formats
+### 3. Alternative Formats
 Translated Markdown generates PDFs, ePubs, printed books—not possible with browser translation.
+
+### 4. Discoverability & SEO
+A Chinese student searching "Python 经济学 教程" finds `lecture-python.zh-cn`. They won't find "English site + Google Translate."
+
+### 5. Citability
+Permanent URLs that can be cited in academic work. Google Translate URLs depend on their service and model changes.
 
 ---
 
@@ -88,8 +88,7 @@ Translated Markdown generates PDFs, ePubs, printed books—not possible with bro
 ✅ Glossary-enforced terminology  
 ✅ Version controlled with review  
 ❌ Setup complexity (API keys, workflows)  
-❌ Cost (Claude API per-token pricing)  
-❌ Limited languages (requires glossary creation)
+❌ Cost (Claude API per-token pricing)
 
 ### Browser Translation  
 ✅ Zero setup, instant, free  
