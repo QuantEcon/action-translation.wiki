@@ -10,7 +10,9 @@
 
 <img width="577" height="148" alt="image" src="https://github.com/user-attachments/assets/afae6849-1946-4945-9731-cd6bad4ba2a8" />
 
-- In https://python.quantecon.org/wald_friedman_2.html, "draw a $z_{k+1}$" is translated as "他推迟了决定，转而选择画一幅图。"("drawing a picture z_{k+1}")
+- In https://python.quantecon.org/wald_friedman_2.html, 
+    - "draw a $z_{k+1}$" is translated as "他推迟了决定，转而选择画一幅图。"("drawing a picture z_{k+1}")
+    - "and draws no more $z$ is translated as "不再抽烟$z$的" ("Not smoking $z$" [Not sure where smoking comes from in the translation").
 <img width="1487" height="749" alt="image" src="https://github.com/user-attachments/assets/41028856-f2ff-43d3-b207-53cd6f950d8b" />
 
 <img width="1487" height="781" alt="image" src="https://github.com/user-attachments/assets/e8909811-e8ef-4d43-9f86-01c206663210" />
