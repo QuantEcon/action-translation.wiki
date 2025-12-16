@@ -6,7 +6,36 @@ This document compares **action-translation** (GitHub Action using Claude AI) wi
 
 > "Why build this tool when readers can just use Google Translate on the English site?"
 
-**Short answer**: Google Translate is a general-purpose tool optimized for casual web browsing—not scientific/educational content. Our testing shows it produces **inconsistent, mixed-language documents** when applied to technical lectures.
+**Short answer**: Google Translate is optimized for casual web browsing—not scientific/educational content. More importantly, it's **read-only**. Translated repositories enable international collaboration, quality control, and long-term maintenance.
+
+---
+
+## Why Maintain Translated Repositories?
+
+### 1. International Collaboration
+
+Google Translate is read-only—if a translation is wrong, readers can't fix it.
+
+Translated repositories enable a **community contribution model**:
+- Native speakers submit PRs to improve translations
+- Domain experts correct technical terminology
+- Translations improve over time through contributions
+
+**How action-translation enables this**: When the English source is updated, the action automatically creates a PR in the translated repository with only the changed sections. Contributors review and refine the AI translation before merging. The translated repository stays in sync with source while benefiting from human expertise.
+
+### 2. Quality Control
+- **Custom glossaries**: 357 terms ensure "marginal utility" → "边际效用" consistently
+- **Human review**: All translations go through PR review before publication
+- **Code-aware**: Translates comments while preserving variable names
+
+### 3. Alternative Formats
+Translated Markdown generates PDFs, ePubs, printed books—not possible with browser translation.
+
+### 4. Discoverability & SEO
+A Chinese student searching "Python 经济学 教程" finds `lecture-python.zh-cn`. They won't find "English site + Google Translate."
+
+### 5. Citability
+Permanent URLs that can be cited in academic work. Google Translate URLs depend on their service and model changes.
 
 ---
 
@@ -41,29 +70,6 @@ x = np.ones(3)            # 三个元素为一的向量      ← Chinese
 ```
 
 This matters for educational content where code comments explain what's happening. A Chinese student reading Google-translated content still encounters English explanations in the code itself.
-
----
-
-## Why Maintain Translated Repositories?
-
-Beyond translation quality, there are strategic reasons for separate translated repositories:
-
-### 1. International Collaboration
-Native speakers can submit PRs to improve translations. Google Translate is read-only.
-
-### 2. Quality Control
-- **Custom glossaries**: 357 terms ensure "marginal utility" → "边际效用" consistently
-- **Human review**: All translations go through PR review before publication
-- **Code-aware**: Translates comments while preserving variable names
-
-### 3. Alternative Formats
-Translated Markdown generates PDFs, ePubs, printed books—not possible with browser translation.
-
-### 4. Discoverability & SEO
-A Chinese student searching "Python 经济学 教程" finds `lecture-python.zh-cn`. They won't find "English site + Google Translate."
-
-### 5. Citability
-Permanent URLs that can be cited in academic work. Google Translate URLs depend on their service and model changes.
 
 ---
 
