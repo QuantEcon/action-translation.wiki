@@ -16,7 +16,9 @@ Browser translation doesn't understand domain context. The same English word can
 | "where" (math) | 在哪里 (where is it?) | 其中 | Wrong usage |
 | "above" (greater than) | 以上 (everything above) | 大于 | Wrong meaning |
 
-## Concrete Example
+## Concrete Examples
+
+**Example 1: "Draw" → "Draw a picture"**
 
 **English source** (from [Wald-Friedman lecture](https://python.quantecon.org/wald_friedman_2.html)):
 > "He postpones deciding and chooses instead to draw a $z_{k+1}$"
@@ -30,6 +32,17 @@ Browser translation doesn't understand domain context. The same English word can
 > (He postpones deciding and chooses to **draw [a sample]** $z_{k+1}$)
 
 The browser translation is **incorrect**. A student reading this would be confused about why the statistician is suddenly drawing pictures.
+
+**Example 2: "Draws" → "Smoking"**
+
+**English source** (same lecture):
+> "and draws no more $z$"
+
+**Google Translate**:
+> "不再抽烟$z$的"  
+> (**Not smoking** $z$)
+
+This is completely nonsensical. "抽烟" means "smoking cigarettes"—it has nothing to do with sampling from a distribution. The browser somehow confused "draw" (sample) with "抽" (which can mean draw/pull, but combined with 烟 means smoking).
 
 ## Why This Happens
 
