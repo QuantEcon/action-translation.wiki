@@ -59,9 +59,9 @@ We tested both approaches on the same lecture:
 | **Math equations** | ✅ Renders | ✅ Renders |
 | **Overall consistency** | ✅ Fully Chinese | ⚠️ Mostly Chinese |
 
-### The Key Difference: Code Comments
+### Key Differences
 
-The clearest distinction is **code comment handling**. Google Translate leaves code comments in English:
+**Code comments**: Google Translate leaves code comments in English:
 
 ```python
 # Google Translate:
@@ -71,7 +71,9 @@ x = np.ones(3)            # Vector of three ones    ← English
 x = np.ones(3)            # 三个元素为一的向量      ← Chinese
 ```
 
-This matters for educational content where code comments explain what's happening. A Chinese student reading Google-translated content still encounters English explanations in the code itself.
+This matters for educational content where code comments explain what's happening.
+
+**Figure labels**: Matplotlib figures have titles, axis labels, and legends embedded in code. Google Translate cannot reach into rendered images—a Chinese student sees English labels on every plot. action-translation translates these strings in the source code before execution.
 
 ---
 
