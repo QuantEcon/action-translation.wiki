@@ -23,6 +23,8 @@ Translated repositories enable a **community contribution model**:
 
 **How action-translation enables this**: When the English source is updated, the action automatically creates a PR in the translated repository with only the changed sections. Contributors review and refine the AI translation before merging. The translated repository stays in sync with source while benefiting from human expertise.
 
+**Planned feature**: Suggestions from translated repositories could flow back to improve the English source. Native speakers often catch errors or ambiguities that English authors missed.
+
 ### 2. Quality Control
 - **Custom glossaries**: 357 terms ensure "marginal utility" → "边际效用" consistently
 - **Human review**: All translations go through PR review before publication
